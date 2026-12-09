@@ -1,0 +1,21 @@
+[package]
+name = "rogtop"
+version = "0.1.0"
+edition = "2024"
+# let-chains (`if let ... && let ...`) are stable since 1.88
+rust-version = "1.88"
+description = "Lightweight terminal telemetry, background logger and crash forensics for AMD ASUS ROG laptops"
+license = "MIT"
+repository = "https://github.com/BogiSyderbo/rogtop"
+readme = "README.md"
+keywords = ["asus", "rog", "amdgpu", "thermal", "tui"]
+categories = ["command-line-utilities", "hardware-support"]
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
