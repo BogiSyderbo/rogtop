@@ -1,5 +1,5 @@
 //! Interactive dashboard: zero-dependency ANSI cell buffer, single-threaded poll() loop,
-//! no animations or GUI effects, simple black-and-white ROG pixel art.
+//! no animations or GUI effects, red ASCII ROG logo art.
 
 pub mod art;
 pub mod canvas;
@@ -880,7 +880,7 @@ fn draw_logger_status(c: &mut Canvas, app: &App, mut x: u16, y: u16, mx: u16) ->
 }
 
 fn draw_header_big(c: &mut Canvas, app: &App, area: Rect) {
-    // Simple black-and-white ROG pixel art logo on the left
+    // Red ASCII ROG logo on the left
     art::draw_logo(c, area.x + 1, area.y);
 
     let ix = area.x + 1 + art::LOGO_W + 3;

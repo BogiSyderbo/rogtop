@@ -43,12 +43,6 @@ impl Style {
         dim: false,
         rev: false,
     };
-    pub const WHITE: Style = Style {
-        fg: Color::White,
-        bold: false,
-        dim: false,
-        rev: false,
-    };
     pub const WHITE_BOLD: Style = Style {
         fg: Color::White,
         bold: true,
